@@ -112,22 +112,32 @@ python attendance.py
 * When an unregistered face is detected, it shows a **red rectangle** with the label **"Unknown"**.
 * Press `q` while focused on the camera window to quit.
 
+### Step 4: Run the Web Dashboard (`dashboard.py`)
+Open a beautiful web-based interface for teachers/administrators to view check-in logs:
+```bash
+python dashboard.py
+```
+* Open your browser and go to `http://127.0.0.1:5000` to access the Admin Portal.
+* View total registered students, today's check-ins, and a live-syncing logs table.
+* Filter results instantly using the real-time search box (by Student ID, Name, or Date).
+* Download the full, structured attendance report by clicking the **Download Excel/CSV** button.
+
 ---
 
 ## Screenshots Section
 *(Add your own screenshots here after running the system)*
 * **Face Capture Window**: Shows facial bounding box and frame count tracker.
 * **Live Attendance Feed**: Green boxes for recognized students and bottom notification banner.
+* **Web Dashboard**: Dark-mode dashboard showing metrics and logs table.
 * **Excel/CSV Export**: Shows the generated `attendance.csv` file structure.
 
 ---
 
 ## Future Improvements
 
-1. **Web Dashboard**: Create a simple Flask or FastAPI web interface to view attendance records.
-2. **Email Alerts**: Automatically email attendance sheets to teachers/parents at the end of the day.
-3. **Active Liveness Detection**: Integrate simple blink detection to prevent recognition from photos.
-4. **Multiple Cascades**: Use eye and smile cascades to ensure active face presence.
+1. **Email Alerts**: Automatically email attendance sheets to teachers/parents at the end of the day.
+2. **Active Liveness Detection**: Integrate simple blink detection to prevent recognition from photos.
+3. **Multiple Cascades**: Use eye and smile cascades to ensure active face presence.
 
 ---
 
