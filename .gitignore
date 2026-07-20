@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python compiled cache
+__pycache__/
+*.pyc
+
+# Personal dataset and local trained models
+dataset/
+trainer/
+
+# Database files and generated attendance logs
+attendance.db
+attendance.csv
+
+# IDE / Editor configuration folders
+.vscode/
+.idea/
